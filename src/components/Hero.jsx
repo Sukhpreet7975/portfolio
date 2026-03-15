@@ -60,7 +60,7 @@ function Hero() {
         </a>
 
         <a
-          href="/Sukhpreet_Singh_Resume.pdf"
+          href="/Resume.pdf"
           download
           className="bg-linear-to-r from-green-500 to-emerald-500 px-5 py-3 rounded-xl flex items-center gap-2 hover:scale-105 transition-transform shadow-md shadow-green-500/30"
         >
