@@ -3,18 +3,24 @@ import { Link } from "react-router-dom"
 
 function Projects() {
   return (
-    <section id="projects" className="py-20 px-4 md:px-10 bg-linear-to-br from-slate-900 via-indigo-950 to-slate-900 text-white">
+    <section
+      id="projects"
+      className="py-20 px-4 md:px-10 bg-linear-to-br from-slate-950 via-indigo-950 to-black text-white min-h-screen flex flex-col justify-center"
+    >
 
-      <h2 className="text-3xl font-bold text-center mb-12">
-        Projects
-      </h2>
+      <div className="max-w-3xl mx-auto text-center mb-10">
+        <h2 className="text-3xl md:text-4xl font-bold">Projects</h2>
+        <p className="text-gray-300 mt-3">
+          A selection of projects showcasing practical full-stack builds, clean UI, and real-world user value.
+        </p>
+      </div>
 
-      <div className="grid gap-6 md:grid-cols-3 max-w-6xl mx-auto">
+      <div className="grid gap-5 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto">
 
         {/* Splity */}
-        <div className="bg-gray-900 p-6 rounded-xl flex flex-col justify-between">
+        <div className="bg-slate-900/90 border border-cyan-500/15 p-6 rounded-2xl flex flex-col justify-between shadow-lg shadow-cyan-500/10 hover:-translate-y-1 transform transition-all duration-300">
           <div>
-            <h3 className="text-xl font-semibold mb-2">
+            <h3 className="text-xl font-semibold mb-2 text-white">
               Splity – Expense Tracker
             </h3>
 
@@ -55,9 +61,9 @@ function Projects() {
         </div>
 
         {/* Amazon Clone */}
-        <div className="bg-gray-900 p-6 rounded-xl flex flex-col justify-between">
+        <div className="bg-slate-900/90 border border-cyan-500/15 p-6 rounded-2xl flex flex-col justify-between shadow-lg shadow-cyan-500/10 hover:-translate-y-1 transform transition-all duration-300">
           <div>
-            <h3 className="text-xl font-semibold mb-2">
+            <h3 className="text-xl font-semibold mb-2 text-white">
               Amazon Clone
             </h3>
 
@@ -99,9 +105,9 @@ function Projects() {
         </div>
 
         {/* CPU Scheduling */}
-        <div className="bg-gray-900 p-6 rounded-xl flex flex-col justify-between">
+        <div className="bg-slate-900/90 border border-cyan-500/15 p-6 rounded-2xl flex flex-col justify-between shadow-lg shadow-cyan-500/10 hover:-translate-y-1 transform transition-all duration-300">
           <div>
-            <h3 className="text-xl font-semibold mb-2">
+            <h3 className="text-xl font-semibold mb-2 text-white">
               CPU Scheduling Algorithm Simulator
             </h3>
 

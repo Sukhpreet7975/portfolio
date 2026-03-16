@@ -14,6 +14,7 @@ function Navbar() {
         <div className="hidden md:flex items-center gap-5 text-sm text-gray-200">
           <a href="#about" className="hover:text-cyan-300 transition">About</a>
           <a href="#skills" className="hover:text-cyan-300 transition">Skills</a>
+          <a href="#certificates" className="hover:text-cyan-300 transition">Certificates</a>
           <a href="#projects" className="hover:text-cyan-300 transition">Projects</a>
           <a href="#training" className="hover:text-cyan-300 transition">Training</a>
           <a href="#education" className="hover:text-cyan-300 transition">Education</a>
@@ -32,8 +33,9 @@ function Navbar() {
       {open && (
         <div className="md:hidden bg-slate-900/95 border-t border-white/10 px-4 py-3">
           <div className="flex flex-col gap-3 text-sm text-gray-200">
-            <a href="#about" className="hover:text-cyan-300">About</a>
+              <a href="#about" className="hover:text-cyan-300">About</a>
             <a href="#skills" className="hover:text-cyan-300">Skills</a>
+            <a href="#certificates" className="hover:text-cyan-300">Certificates</a>
             <a href="#projects" className="hover:text-cyan-300">Projects</a>
             <a href="#training" className="hover:text-cyan-300">Training</a>
             <a href="#education" className="hover:text-cyan-300">Education</a>

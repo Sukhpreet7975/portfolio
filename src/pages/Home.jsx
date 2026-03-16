@@ -5,6 +5,7 @@ import Skills from "../components/Skills"
 import Projects from "../components/Projects"
 import Training from "../components/Training"
 import Education from "../components/Education"
+import Certificates from "../components/Ceritificates"
 import Contact from "../components/Contact"
 import Footer from "../components/Footer"
 
@@ -15,6 +16,7 @@ function App() {
       <Hero />
       <About />
       <Skills />
+      <Certificates />
       <Projects />
       <Training />
       <Education />

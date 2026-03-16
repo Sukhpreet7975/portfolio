@@ -5,11 +5,12 @@ import { VscVscode } from "react-icons/vsc"
 
 function Skills() {
   return (
-    <section id="skills" className="py-20 px-4 md:px-10 bg-linear-to-br from-slate-950 via-gray-900 to-indigo-950">
+    <section id="skills" className="py-20 px-4 md:px-10 bg-linear-to-br from-slate-950 via-gray-900 to-indigo-950 min-h-screen flex flex-col justify-center">
 
-      <h2 className="text-3xl font-bold text-center mb-3 text-white">
-        Skills & Tools
-      </h2>
+      <div className="max-w-2xl mx-auto text-center mb-5">
+        <h2 className="text-3xl font-bold text-white">Skills & Tools</h2>
+        <p className="text-gray-300 mt-2 text-sm md:text-base">Technologies and tools I use to build production-ready apps.</p>
+      </div>
 
       <p className="text-center text-gray-400 mb-12 text-lg tracking-widest font-mono">
         Code. Debug. Learn. Repeat.

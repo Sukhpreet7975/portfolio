@@ -2,17 +2,14 @@ import certificate from "../assets/cipher-dsa-certificate.jpg";
 
 function Training() {
   return (
-    <section id="training" className="py-20 px-4 md:px-10 bg-linear-to-br from-violet-950 via-indigo-950 to-slate-900 text-white">
+    <section id="training" className="py-20 px-4 md:px-10 bg-linear-to-br from-violet-950 via-indigo-950 to-slate-900 text-white min-h-screen flex flex-col justify-center">
 
       <div className="max-w-6xl mx-auto">
 
-        <h2 className="text-3xl font-bold text-center mb-4">
-          Training
-        </h2>
-
-        <p className="text-center text-gray-400 mb-12">
-          Sharpening problem-solving skills through algorithms and data structures
-        </p>
+        <div className="max-w-2xl mx-auto text-center mb-4">
+          <h2 className="text-3xl font-bold">Training</h2>
+          <p className="text-gray-300 mt-2">Sharpening problem-solving skills through algorithms and data structures</p>
+        </div>
 
         <div className="bg-linear-to-br from-slate-900 via-gray-900 to-indigo-900 p-8 rounded-3xl shadow-2xl border border-white/10">
 

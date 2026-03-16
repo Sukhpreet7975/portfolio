@@ -4,10 +4,11 @@ import { FiPhone, FiMapPin } from "react-icons/fi";
 
 function Contact() {
   return (
-    <section id="contact" className="py-20 px-4 md:px-6 bg-linear-to-br from-indigo-950 via-slate-900 to-black text-white">
-      <h2 className="text-3xl font-bold text-center mb-2">Contact</h2>
-
-      <h3 className="text-xl text-center text-gray-300 mb-6">Get In Touch</h3>
+    <section id="contact" className="py-20 px-4 md:px-6 bg-linear-to-br from-indigo-950 via-slate-900 to-black text-white min-h-screen flex flex-col justify-center">
+      <div className="max-w-2xl mx-auto text-center mb-3">
+        <h2 className="text-3xl font-bold">Contact</h2>
+        <h3 className="text-xl text-gray-300 mt-2">Get in touch with me</h3>
+      </div>
 
       <p className="text-center text-gray-400 max-w-2xl mx-auto mb-12">
         I’m currently open to internship and full-time opportunities. If you

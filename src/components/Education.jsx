@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 function Education() {
   const MotionTitle = motion.h2;
   const MotionSection = motion.div;
+  const MotionSubtitle = motion.p;
 
   // Animation variants for framer-motion
   const fadeInUp = {
@@ -15,17 +16,34 @@ function Education() {
   };
 
   return (
-    <section className="py-20 px-10 bg-gray-900" id="education">
-      <MotionTitle
-        className="text-4xl md:text-5xl font-bold text-center mb-12 text-white"
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8 }}
-      >
-        Education
-      </MotionTitle>
+    <section className="py-20 px-4 md:px-8 bg-linear-to-br from-slate-950 via-indigo-950 to-black text-white min-h-screen flex flex-col justify-center" id="education">
+      
+      {/* Title */}
+      <div className="max-w-2xl mx-auto text-center mb-4">
+        <MotionTitle
+          className="text-3xl md:text-4xl font-bold text-white"
+          initial={{ opacity: 0, y: -20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.4 }}
+          transition={{ duration: 0.7 }}
+        >
+          Education
+        </MotionTitle>
 
-      <div className="max-w-4xl mx-auto space-y-10">
+        {/* Catchy line */}
+          <MotionSubtitle
+          className="text-center text-gray-300 mb-12 max-w-2xl mx-auto"
+          initial={{ opacity: 0, y: 15 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.5 }}
+          transition={{ delay: 0.2, duration: 0.8 }}
+        >
+          My academic journey that built a strong foundation in computer science,
+          programming, and modern software development.
+        </MotionSubtitle>
+      </div>
+
+      <div className="max-w-5xl mx-auto space-y-6 lg:space-y-8">
 
         {/* B.Tech */}
         <MotionSection
